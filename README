@@ -2,7 +2,7 @@
         JAVA BANKING APPLICATION - OOP PROJECT
 ==================================================
 
-Author: [Your Name]
+Author: Shivkumar
 Language: Java
 Packages: bank
 
@@ -27,11 +27,13 @@ BANKING/
 │
 ├── src/
 │   └── bank/
-│       ├── Account.java          (Abstract base class)
-│       ├── SavingsAccount.java   (Savings account implementation)
-│       ├── CurrentAccount.java   (Current account implementation)
-│       ├── Bank.java             (Manages all accounts)
-│       ├── Main.java             (Menu-driven application)
+│   |    ├── Account.java          (Abstract base class)
+│   |    ├── SavingsAccount.java   (Savings account implementation)
+│   |    ├── CurrentAccount.java   (Current account implementation)
+│   |    ├── Bank.java             (Manages all accounts)
+│   |    ├── Main.java             (Menu-driven application)
+    └── test/
+         |__BankTest.java
 │
 └── README.txt                    (This file)
 
@@ -44,10 +46,11 @@ HOW TO COMPILE & RUN
    cd path/to/BANKING/src
 
 3. Compile all Java files:
-   javac bank/*.java
+   javac bank/*.java test/*.java
 
-4. Run the application:
-   java bank.Main
+4. Run the application either run Main or TestFile:
+   ---java bank.Main
+   ---java text.BankTest
 
 --------------------------------------------------
 FEATURES / MENU OPTIONS
