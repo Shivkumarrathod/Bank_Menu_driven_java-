@@ -1,0 +1,103 @@
+==================================================
+        JAVA BANKING APPLICATION - OOP PROJECT
+==================================================
+
+Author: [Your Name]
+Language: Java
+Packages: bank
+
+--------------------------------------------------
+DESCRIPTION
+--------------------------------------------------
+This is a simple console-based banking application built
+using Object-Oriented Programming (OOP) principles in Java.
+
+The application supports:
+- Multiple account types (Savings & Current)
+- Deposits, Withdrawals, Transfers
+- Interest calculation for savings accounts
+- Overdraft support for current accounts
+- Account creation at runtime
+- Viewing all account details
+
+--------------------------------------------------
+FOLDER STRUCTURE
+--------------------------------------------------
+BANKING/
+│
+├── src/
+│   └── bank/
+│       ├── Account.java          (Abstract base class)
+│       ├── SavingsAccount.java   (Savings account implementation)
+│       ├── CurrentAccount.java   (Current account implementation)
+│       ├── Bank.java             (Manages all accounts)
+│       ├── Main.java             (Menu-driven application)
+│
+└── README.txt                    (This file)
+
+--------------------------------------------------
+HOW TO COMPILE & RUN
+--------------------------------------------------
+1. Open a terminal/command prompt.
+
+2. Navigate to the 'src' folder:
+   cd path/to/BANKING/src
+
+3. Compile all Java files:
+   javac bank/*.java
+
+4. Run the application:
+   java bank.Main
+
+--------------------------------------------------
+FEATURES / MENU OPTIONS
+--------------------------------------------------
+When you run the program, you'll see:
+
+=== Banking Menu ===
+1. Create Savings Account
+2. Create Current Account
+3. Deposit
+4. Withdraw
+5. Transfer
+6. Check Balance
+7. Display All Accounts
+0. Exit
+
+--------------------------------------------------
+FEATURE DETAILS
+--------------------------------------------------
+1. **Create Savings Account**
+   - Ask for account number, holder name, interest rate.
+   - Starts with zero balance.
+
+2. **Create Current Account**
+   - Ask for account number, holder name, overdraft limit.
+   - Starts with zero balance.
+
+3. **Deposit**
+   - Add money to a chosen account.
+
+4. **Withdraw**
+   - Withdraw money if balance (or overdraft for current account) allows.
+
+5. **Transfer**
+   - Transfer funds from one account to another.
+
+6. **Check Balance**
+   - Display the current balance of a chosen account.
+
+7. **Display All Accounts**
+   - Show all accounts in the bank with balances.
+
+--------------------------------------------------
+NOTES
+--------------------------------------------------
+- The application runs in console mode.
+- Initial sample accounts are:
+  - SavingsAccount: 101, Alice, interest rate 5%
+  - CurrentAccount: 102, Bob, overdraft limit 1000
+- You can extend functionality by adding account removal,
+  transaction history, or file-based data persistence.
+
+==================================================
